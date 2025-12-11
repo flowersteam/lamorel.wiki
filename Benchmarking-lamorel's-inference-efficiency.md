@@ -12,7 +12,7 @@ We compared the time required by the three methods to score a varying number of 
 - Loading config: float16  
 - GPU: NVIDIA QUADRO RTX 8000
 
-![Scoring results](https://github.com/flowersteam/lamorel/docs/benchmark/vllm_API_vs_lamorel_vs_transformers_score.png)
+![Scoring results](https://github.com/flowersteam/lamorel/blob/main/docs/benchmark/vllm_API_vs_lamorel_vs_transformers_score.png)
 
 ## Generate
 We compared the time required by the three methods when asked to generate text following a context.
@@ -25,7 +25,7 @@ We used the following configuration:
 - Loading config: float16  
 - GPU: NVIDIA QUADRO RTX 8000
 
-![Generation results - varying contexts](https://github.com/flowersteam/lamorel/docs/benchmark/vllm_API_vs_lamorel_vs_transformers_generate_nb_rqt.png)
+![Generation results - varying contexts](https://github.com/flowersteam/lamorel/blob/main/docs/benchmark/vllm_API_vs_lamorel_vs_transformers_generate_nb_rqt.png)
 
 ### Varying the number of sequences to generate
 We then studied how varying the number of output sequences (given a single context) affects the time efficiency.
@@ -35,5 +35,5 @@ We used the following configuration:
 - Loading config: float16  
 - GPU: NVIDIA QUADRO RTX 8000
 
-![Generation results - varying output sequences](https://github.com/flowersteam/lamorel/docs/benchmark/vllm_API_vs_lamorel_vs_transformers_generate_nb_rsp.png)
+![Generation results - varying output sequences](https://github.com/flowersteam/lamorel/blob/main/docs/benchmark/vllm_API_vs_lamorel_vs_transformers_generate_nb_rsp.png)
 
