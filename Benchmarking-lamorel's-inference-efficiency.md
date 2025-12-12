@@ -4,7 +4,7 @@ We compared the time efficiency of `lamorel`'s two inference methods
 - `generate`
 - `score`
 
-Overall, our results indicate that `lamorel` is particularly efficient for scoring. Its efficiency is then on par with `transformers` when it comes to generating, which remains less efficient than `vLLM`, especially when generating multiple sequences given a single prompt.
+Overall, our results indicate that `lamorel` is particularly efficient for scoring. Its efficiency is on par with `transformers` when it comes to generating, which remains less efficient than `vLLM`, especially when generating multiple sequences given a single prompt.
 
 ## Score
 We compared the time required by the three methods to score a varying number of candidates (`a sentence`) given the same context (`This is an example prompt, continue it with `). We used the following configuration: 
